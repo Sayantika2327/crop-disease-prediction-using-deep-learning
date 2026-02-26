@@ -7,15 +7,15 @@ __pycache__/
 *.pyo
 *.pyd
 
-# Jupyter Notebook checkpoints
+# Jupyter
 .ipynb_checkpoints/
 
-# Dataset (DO NOT push large datasets)
+# Dataset (large files)
 Plant_Disease_Dataset/
 
-# Model files (optional - comment out if you want to push model)
-trained_model.h5
-trained_model.keras
+# Model files (comment out if you want to push)
+ trained_model.h5
+ trained_model.keras
 
 # Logs
 *.log
