@@ -1,0 +1,25 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Dataset (DO NOT push large datasets)
+Plant_Disease_Dataset/
+
+# Model files (optional - comment out if you want to push model)
+trained_model.h5
+trained_model.keras
+
+# Logs
+*.log
+
+# Windows system files
+Thumbs.db
+desktop.ini
