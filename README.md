@@ -15,10 +15,6 @@ Give it a picture of a leaf, and the model tells you:
 
 ## 🌾 Supported Crops & Diseases
 
-The model classifies **38 categories** across these crops:
-
-`Apple` · `Blueberry` · `Cherry` · `Corn (Maize)` · `Grape` · `Orange` · `Peach` · `Bell Pepper` · `Potato` · `Raspberry` · `Soybean` · `Squash` · `Strawberry` · `Tomato`
-
 Examples of detectable conditions include Apple Scab, Black Rot, Cedar Apple Rust, Corn Common Rust, Grape Esca (Black Measles), Citrus Greening, Potato Early/Late Blight, Tomato Yellow Leaf Curl Virus, and healthy-leaf classes for every crop.
 
 ## 🧠 Model Architecture
